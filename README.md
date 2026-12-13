@@ -27,35 +27,9 @@ keep locators and page actions separate from test execution code.
 ## Test Scenarios Covered
 
 ### 1. Login
-
--   Navigate to the Login page.
--   Enter valid and invalid credentials.
--   Submit the login form.
--   Verify the appropriate result or validation message.
-
 ### 2. Registration
-
--   Navigate to the Registration page.
--   Enter user information.
--   Select values from dropdowns.
--   Complete required fields.
--   Submit the registration form.
--   Verify the registration result.
-
 ### 3. Forgot Password
-
--   Navigate to the Forgot Password page.
--   Enter the registered email address.
--   Submit the request.
--   Verify the confirmation or validation message.
-
 ### 4. Form Submission
-
--   Navigate to the relevant form.
--   Enter data into input fields.
--   Select dropdown options and interact with other form elements.
--   Submit the form.
--   Verify the submission result.
 
 ## Technologies and Tools
 
@@ -176,11 +150,9 @@ used.
 ## Author
 
 **Tasmin Tahsin**\
-Aspiring SQA Engineer \| Manual Testing \| API Testing \| Performance
-Testing \| Automation Testing
+Aspiring SQA Engineer 
 
 -   **LinkedIn:** https://www.linkedin.com/in/tasmin-tahsin-164441215/
--   **GitHub:** https://github.com/TasminJannatTahsin
 
 ------------------------------------------------------------------------
 
