@@ -1,0 +1,6 @@
+//login data
+email = qa_testers@qabrains.com
+password = Password123
+
+invalidEmail = testers@qabrains.com
+invalidPassword = password
